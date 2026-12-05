@@ -1,8 +1,6 @@
-# beta--trader
 
-<<<<<<< HEAD
-A market simulator and API that uses ForexGen
-=======
+# Beta-Trader
+## A market simulator and API that uses ForexGen
 **A lightweight Python-based live market plotting and price-access application powered by ForexGen.**
 
 BetaTrader provides a graphical interface for viewing generated financial market data and accessing live-updating prices through a parameter-driven API.
@@ -340,4 +338,3 @@ Future functionality can be introduced independently without changing the curren
 ---
 
 **BetaTrader — Synthetic market data, live price access, and lightweight visualization.**
->>>>>>> 3a74421 (Changed the README)
