@@ -229,6 +229,7 @@ def create_chart():
         height=850,
         inner_width=1.0,
         inner_height=1.0,
+        toolbox = True
     )
 
     chart.layout(
