@@ -364,19 +364,19 @@ def run():
                 last_timestamp = timestamp
                 last_close = candle["close"]
 
-                print(
-                    f"\r"
-                    f"{args.market.upper()} "
-                    f"{args.timeframe.upper()} | "
-                    f"Price: {last_close:.{PRICE_PRECISION}f} | "
-                    f"O: {candle['open']:.{PRICE_PRECISION}f} "
-                    f"H: {candle['high']:.{PRICE_PRECISION}f} "
-                    f"L: {candle['low']:.{PRICE_PRECISION}f} "
-                    f"C: {candle['close']:.{PRICE_PRECISION}f} "
-                    f"| {time.strftime('%H:%M:%S', time.gmtime())} UTC",
-                    end="",
-                    flush=True,
-                )
+                # print(
+                #     f"\r"
+                #     f"{args.market.upper()} "
+                #     f"{args.timeframe.upper()} | "
+                #     f"Price: {last_close:.{PRICE_PRECISION}f} | "
+                #     f"O: {candle['open']:.{PRICE_PRECISION}f} "
+                #     f"H: {candle['high']:.{PRICE_PRECISION}f} "
+                #     f"L: {candle['low']:.{PRICE_PRECISION}f} "
+                #     f"C: {candle['close']:.{PRICE_PRECISION}f} "
+                #     f"| {time.strftime('%H:%M:%S', time.gmtime())} UTC",
+                #     end="",
+                #     flush=True,
+                # )
 
             except urllib.error.HTTPError as exc:
 
